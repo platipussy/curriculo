@@ -1,0 +1,75 @@
+<!doctype html>
+
+<html lang="PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Joel Lage" />
+    <meta name="description" content="The official website for my curriculum" />
+    <title>Joel Lage CV</title>
+    <link rel="icon" href="img/logo1.png" type="image/x-icon" />
+    <link rel="stylesheet" href="main.css" type="text/css" />
+  </head>
+
+  <body>
+    <div class="box" id="box8">
+      <form id="contacto">
+        <fieldset>
+          <legend>Contacte-me</legend>
+
+          <p>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="email@email.com"
+              required
+            />
+          </p>
+          <p>
+            Título:
+            <input type="radio" name="titulo" id="titulo" required />
+            <label for="titulo">Sr.</label>
+
+            <input type="radio" name="titulo" id="titulo" required />
+            <label for="titulo">Sra.</label>
+
+            <input type="radio" name="titulo" id="titulo" required />
+            <label for="titulo">Dr.</label>
+
+            <input type="radio" name="titulo" id="titulo" required />
+            <label for="titulo">Dra.</label>
+          </p>
+          <p>
+            Assunto:
+            <input type="radio" name="Assunto" id="Assunto" required />
+            <label for="Assunto">Marcação de consulta</label>
+
+            <input type="radio" name="Assunto" id="Assunto" required />
+            <label for="Assunto">Procuro Prestador de Serviços</label>
+
+            <input type="radio" name="Assunto" id="Assunto" required />
+            <label for="Assunto">Outro:</label>
+            <input type="text" name="Assunto" id="Assunto" required />
+          </p>
+
+          <p>
+            <label for="message">Mensagem:</label><br />
+            <textarea
+              name="message"
+              id="message"
+              cols="30"
+              rows="10"
+              placeholder="Escreva aqui a sua mensagem"
+            ></textarea>
+          </p>
+        </fieldset>
+        <p>
+          <button type="submit">Submeter</button>
+          <button type="reset">Apagar</button>
+        </p>
+      </form>
+      <a href="/">Voltar ao inicio</a>
+    </div>
+  </body>
+</html>

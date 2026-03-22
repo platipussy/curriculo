@@ -1,0 +1,124 @@
+body {
+  background-color: rgba(63, 63, 63, 0.849);
+  font-family: Verdana, arial;
+}
+
+footer {
+  background-color: rgba(63, 63, 63, 0.788);
+  width: 1034px;
+  margin: auto;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  font-family: Verdana, arial;
+}
+
+.box {
+  margin: auto;
+  margin-top: 30px;
+  width: 1000px;
+  background-color: white;
+  padding: 15px;
+  position: relative;
+}
+
+.nav {
+  margin: auto;
+  width: 1030px;
+  background-color: rgb(63, 63, 63);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navegacao ul {
+  list-style-type: none;
+  background-color: rgb(63, 63, 63);
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+}
+
+.navegacao a {
+  color: white;
+  text-decoration: none;
+  padding: 21.5px;
+  display: block;
+  text-align: center;
+}
+
+.navegacao a:hover {
+  background-color: rgb(10, 10, 10);
+}
+
+.navegacao li {
+  float: left;
+}
+
+#eu {
+  margin-left: 430px;
+}
+
+.text {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+}
+
+#nome {
+  color: rgb(24, 24, 124);
+}
+
+#tittle {
+  font-size: 24px;
+}
+
+#links {
+  position: absolute;
+  left: 200px;
+  top: 50%;
+  transform: translateY(-25%);
+}
+
+h2 {
+  margin: 0px;
+  padding-top: 10px;
+  padding-left: 15px;
+  padding-bottom: 35px;
+}
+
+p {
+  padding-left: 15px;
+  padding-right: 15px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.linguas {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+  overflow: hidden;
+}
+
+.linguas li {
+  float: left;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+td {
+  line-height: 1.5;
+  text-align: justify;
+}
+
+td:first-child {
+  width: 200px;
+  height: 70px;
+  text-align: center;
+  vertical-align: top;
+}
+
+td:nth-child(2) {
+  text-align: left;
+  vertical-align: top;
+}
